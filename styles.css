@@ -1,0 +1,362 @@
+
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap);
+*{
+    font-family: 'Montserrat';
+}
+body{
+    
+  margin: 0 auto;
+}
+
+header.header{
+    display:flex;
+    align-items: center;
+    
+    
+}
+
+h3{
+    font-size: 20px;
+    background-color: #ADD981;
+    max-width: 20px;
+}
+header.header img{
+width: 150px;
+
+}
+section.top-page{
+    
+    background-image: url('PHOTO_checpoint2/logo_resto/salle-restaurant-nuit.jpg');
+    height: 80vh;
+    background-size: cover;
+    padding: 25px;
+    
+    
+}
+
+.landing-page{
+  padding: 20px 50px 500px ;
+}
+.big-title{
+  color: white; 
+  font-size:80px ; 
+  font-family: 'Abril FatFace', cursive;
+  font-weight: 100;
+  position: relative;
+  left: 500px;
+  
+}
+
+.para{
+ color:rgb(54, 36, 14) ;
+ text-decoration: none;
+ position: absolute;
+ bottom: 100px;
+ background-size: cover;
+ background-position: left;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+ font-size: 30px;
+
+}
+
+ 
+ .bi{
+    color: aliceblue;
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     
+    background-color: rgb(89, 63, 28) ;
+;   
+    align-items: center;
+}
+
+nav.nav{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+    width: 1000px;
+    margin-left: 100px;
+    background-color: black;
+    height: 100px;
+
+}
+
+nav.nav li{
+   display:flex;
+   color: white; 
+   align-items: center;
+}
+
+/*services*/
+.services{
+  display:flex;
+  justify-content: space-evenly;
+  
+}
+.service-item{
+
+display: flex;
+align-items: center;
+flex-direction: column;
+
+}
+
+.delivery-icon {
+    padding-top: 100px;
+    font-size: 40px;
+    color: rgb(148, 97, 97);;
+}
+
+.service-details {
+    font-weight: 600;
+    width: 200px;
+    text-align: center;
+  }
+
+
+  /* best sells*/
+  /* best sells */
+
+.section-title {
+    font-size: 50px;
+    font-family: 'Abril FatFace', cursive;
+    font-weight: 50;
+    position: relative;
+}
+
+.section-title::before {
+    content: "";
+    position: absolute;
+    background-color: #ADD981;
+    width: 50px;
+    height: 7px;
+    bottom: 0;
+}
+
+
+.entres {
+    margin: 50px;
+    
+}
+
+.best-plants {
+    min-height: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.plant-box {
+    
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.no-grid {
+    min-width: 300px;
+    height: 210px;
+    flex: 1;
+    
+}
+
+.entre1 {
+    background-image: url('PHOTO_checpoint2/entrees/images.jpeg');
+}
+
+.entre2 {
+    background-image: url('PHOTO_checpoint2/entrees/images1.jpeg');
+}
+
+.entre3 {
+    background-image: url('PHOTO_checpoint2/entrees/images2.jpeg');
+}
+
+
+
+.resistance1{
+ padding-top: 50px;
+ padding-left: 50px;
+ padding-right: 50px;
+}
+.rest1 {
+    background-image: url('PHOTO_checpoint2/plat_resistance/allocco.jpeg');
+}
+
+.rest2 {
+    background-image: url('PHOTO_checpoint2/plat_resistance/poisson-braisé.jpeg');
+}
+
+.rest3 {
+    background-image: url('PHOTO_checpoint2/plat_resistance/poulet-braisé.jpeg');
+}
+
+
+.dessert1{
+ padding-top: 100px;
+ padding-left: 50px;
+ padding-right: 50px;
+}
+.dess1 {
+    background-image: url('PHOTO_checpoint2/dessert/chocolat1.jpeg');
+}
+
+.dess2 {
+    background-image: url('PHOTO_checpoint2/dessert/chocolat2.jpeg');
+}
+
+.dess3 {
+    background-image: url('PHOTO_checpoint2/dessert/chocolat3.jpeg');
+}
+
+.plant-details {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    background-color: #FFFFFFDF;
+    padding: 5px ;
+    height: 20px;
+}
+
+.plant-name {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 3px;
+    background-color: antiquewhite;
+    color: rgb(240, 136, 98);
+    
+}
+
+.plant-price {
+    color: #070a03;
+    line-height: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+
+/* pied de page */
+
+.bg-grey {
+        background: #553a07;
+     }
+     .logo-footer {
+        margin-bottom: 40px;
+     }
+     footer {
+            color: rgb(213, 179, 179);
+            
+     }
+     footer p, a {
+    font-size: 12px;
+    font-family: 'Roboto', sans-serif;
+    
+}
+footer h6 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 40px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-size: 30px; 
+   
+    
+}
+footer h6:after {
+    position: absolute;
+    content: "";
+    background: rgb(16, 15, 15);
+    width: 12%;
+    height: 1px;
+    left: 0;
+    bottom: -20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column; 
+    margin-left: 80px;
+}
+     .btn-footer {
+                color: rgb(17, 6, 6);
+                text-decoration: none;
+                border: 1px solid;
+                border-radius: 43px;
+                font-size: 13px;
+                padding: 7px 10px;
+                line-height: 47px;
+     }
+     .btn-footer:hover {
+                
+                text-decoration: none;
+               
+     }
+    .form-footer input[type="text"] {
+        border: none;
+    border-radius: 16px 0 0 16px;
+    outline: none;
+    padding-left: 10px;
+    
+}
+::placeholder {
+    font-size: 10px;
+    padding-left: 10px;
+    font-style: italic;
+}
+ .form-footer input[type="button"] {
+    border: none;
+    background:#232323;
+        margin-left: -5px;
+    color: #fff;
+    outline: none;
+    border-radius: 0 16px 16px 0;
+    padding: 2px 12px;
+}
+     .social .fa {
+    color: grey;
+    font-size: 22px;
+    padding: 10px 15px;
+    background: #3c3c3c;
+}
+     footer ul li {
+    list-style: none;
+    display: block;
+}
+  footer ul  {
+   padding-left: 0;
+}
+footer ul  li a{
+  text-decoration: none;
+  color: rgb(148, 97, 97);
+  text-decoration:none;
+}
+a:hover {
+    text-decoration: none;
+    color: #f5f5f5 !important;
+    
+}
+.nom-aut {
+    border-right: 1px solid grey;
+    height: 100%;
+    font-size: 50px;
+    }
+    .col-md-6 px-4{
+       display: flex;
+       align-items: center;
+       flex-direction: column; 
+       display: inline-block;  
+    }
+    .col-md-6 {
+      display: inline-block;
+      flex: 20px;
+      justify-content: center;  
+      align-items: center;
+      margin: 0px 80px 0 0;
+
+    }
+    .lp{
+        color: aqua;
+        margin-top: none;
+    }
